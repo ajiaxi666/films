@@ -9,24 +9,26 @@
 <meta property="og:site_name" content="林鑫亮 · AI 影像与动态设计">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="referrer" content="no-referrer">
-<meta name="portfolio-revision" content="e7a61f58e4bd2331">
+<meta name="portfolio-revision" content="1e7d9c9bca35b2dd">
 <title>腾讯广告创享会 · 林鑫亮 — AI 影像与动态设计</title>
-<meta name="description" content="丝带先聚拢成一朵花，再沿着超宽画幅展开。色彩从柔和的粉蓝过渡到深蓝，流动的线条在结尾让出标题的位置。">
+<meta name="description" content="在超宽画面里，丝带先向中心收拢成花，再舒展到两侧。粉蓝渐变为深蓝，流动的线条放慢，给标题留出阅读时间。">
 <meta property="og:title" content="腾讯广告创享会 · 林鑫亮 — AI 影像与动态设计">
-<meta property="og:description" content="丝带先聚拢成一朵花，再沿着超宽画幅展开。色彩从柔和的粉蓝过渡到深蓝，流动的线条在结尾让出标题的位置。">
+<meta property="og:description" content="在超宽画面里，丝带先向中心收拢成花，再舒展到两侧。粉蓝渐变为深蓝，流动的线条放慢，给标题留出阅读时间。">
 <meta property="og:url" content="https://ajiaxi666.github.io/films/film-tencent.html">
 <meta property="og:image" content="https://ajiaxi666.github.io/films/files/ec1e6394c8d1a252401d736e/social.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="files/ec1e6394c8d1a252401d736e/poster.webp" fetchpriority="high" media="(min-width: 601px)">
 <link rel="preload" as="image" href="files/ec1e6394c8d1a252401d736e/cover.webp" fetchpriority="high" media="(max-width: 600px)">
-<style>@font-face{font-family:Instrument;src:url(fonts/serif.woff2) format("woff2");font-style:normal;font-display:swap}
+<style>@font-face{font-family:EditorialFallback;src:local("Georgia"),local("Times New Roman"),local("Times"),local("Noto Serif"),local("Droid Serif");font-style:normal;size-adjust:82%}
+@font-face{font-family:EditorialFallback;src:local("Georgia Italic"),local("Times New Roman Italic"),local("Times-Italic"),local("Noto Serif Italic"),local("Droid Serif Italic");font-style:italic;size-adjust:81%}
+@font-face{font-family:Instrument;src:url(fonts/serif.woff2) format("woff2");font-style:normal;font-display:swap}
 @font-face{font-family:Instrument;src:url(fonts/italic.woff2) format("woff2");font-style:italic;font-display:swap}
 @font-face{font-family:Manrope;src:url(fonts/sans.woff2) format("woff2");font-weight:200 800;font-display:swap}
 :root{
  --paper:#f8f7f2;--ink:#22251f;--sub:#565952;--line:#25291e32;--white:#fcfbf7;
  --ease:cubic-bezier(.22,.78,.18,1);--exit:cubic-bezier(.48,0,.66,.55);
- --serif:Instrument,Georgia,'Times New Roman',serif;
+ --serif:Instrument,EditorialFallback,Georgia,'Times New Roman',serif;
  --sans:Manrope,-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
  --nav:clamp(74px,10vh,112px);--nav:clamp(74px,10svh,112px);--edge:clamp(24px,5.2vw,128px);
  --measure:min(1780px,100% - var(--edge)*2);
@@ -178,7 +180,8 @@ dialog:focus{outline:none}
 .title-row h2{font-size:clamp(4rem,9vw,10rem);overflow-wrap:anywhere;line-height:1.08}
 .title-row h2.cjk{font:500 clamp(2rem,5.6vw,6rem)/1.25 var(--sans);letter-spacing:-.05em}
 .title-row .meta{font-size:1rem;gap:22px}
-.detail-visual{height:auto;aspect-ratio:var(--ratio);max-height:78svh;width:auto;max-width:100%;margin:auto}
+.detail-visual{width:100%;height:auto;aspect-ratio:var(--ratio);max-width:calc(78svh * var(--ratio));margin:auto}
+.detail-visual>img{position:absolute;inset:0;object-fit:contain}
 .detail-visual .playlabel{inset:50% auto auto 50%;transform:translate(-50%,-50%);padding:0 24px 0 20px;min-width:max-content;height:54px;font-size:1rem}
 .detail-copy{display:grid;grid-template-columns:minmax(165px,1fr) 1.5fr;gap:48px;margin:clamp(50px,6vw,130px) 0}
 .detail-copy p{overflow-wrap:anywhere;font-size:clamp(1.125rem,1.68vw,2rem);line-height:1.8;letter-spacing:.01em;white-space:pre-line;text-wrap:pretty}
@@ -364,7 +367,7 @@ dialog:focus{outline:none}
 .pair img{min-height:0;min-width:0}
 @media(min-aspect-ratio:19/10) and (min-width:1061px){.montage.duo{grid-template-rows:1fr}.montage.duo .pair{display:none}}
 @media(max-width:500px){.montage.duo{grid-template-rows:minmax(0,1.65fr) minmax(0,1fr)}}
-@media(max-width:760px){.detail-visual{width:100%;height:auto;max-height:none}}
+@media(max-width:760px) and (orientation:portrait){.detail-visual{max-width:100%}}
 @media(prefers-reduced-motion:reduce){.surface:hover .focal,.card:hover .focal,.card .focal,.art .focal{--zoom:1}}
 
 .watch-preferences{display:flex;align-items:center;gap:clamp(4px,1vw,20px)}
@@ -375,9 +378,12 @@ dialog:focus{outline:none}
 @media(max-width:395px){.film-foot{gap:6px;padding-inline:14px}.quality button{padding-inline:11px}#show-captions{padding:0 10px}.watch-preferences{gap:3px}.film-foot,.film-foot button{font-size:13px}}
 @media(max-width:345px){.film-foot{padding-inline:10px}.quality button,#show-captions{padding-inline:9px}.film-foot,.film-foot button{font-size:12.5px}}
 @media(max-width:360px) and (max-height:750px){.author{padding:13px 0 15px}.identity h1{margin-bottom:11px}.feature{grid-template-rows:clamp(265px,min(103vw,49svh),395px) auto}}
-
+.focal:before,.sample:before,.detail-visual:before{content:"";position:absolute;inset:0;pointer-events:none;background:var(--low,none) center/cover no-repeat;filter:blur(9px);transform:scale(1.07)}
+.sample{min-height:0;min-width:0;position:relative;overflow:hidden;background:#ebeae5}
+.sample img{position:absolute;inset:0;transition:opacity .3s ease}
+@media(prefers-reduced-motion:reduce){.sample img{transition:none}}
 </style>
-<script id="catalog" type="application/json">{"schema":1,"profile":{"bio":"我用 AI 制作品牌短片与叙事影像，也做动态设计。\n喜欢从画面里找剪切的时机。比如用飞溅的乳霜接水里的气泡，或让树影沿车身掠过，把观众带进下一段路。","email":""},"projects":[{"title":"La Mer","category":"brand","slug":"la-mer","summary":"面霜罐从墨绿色的褶皱间浮起。乳霜飞溅，镜头沉入水下。气泡掠过面庞，珍珠和花瓣在同一束光里起伏。","duration":17.206,"width":1080,"height":1430,"ai":true,"year":"","id":"c16991d7406e264f76d770c7","files":["captions.vtt","cover.webp","film.mp4","lite.mp4","poster.webp","preview.mp4","social.jpg","still-1.webp","still-2.webp","thumb.webp","tile.webp"],"tint":"#f8f7f2","slowPreview":true,"captions":"WEBVTT\n\n00:00:00.060 --\u003e 00:00:03.900\n[低沉的鼓点和弦乐]\n\n00:00:04.850 --\u003e 00:00:07.180\n[水声随节拍响起]\n\n00:00:07.600 --\u003e 00:00:13.690\n[水下气泡声]\n\n00:00:14.300 --\u003e 00:00:16.430\n[水花溅起，音乐收尾]\n\n"},{"title":"BMW","category":"brand","slug":"bmw","summary":"从尾灯亮起到头盔扣上，最初的速度感来自几个很短的特写。镜头贴近车身，树影沿引擎盖滑过，最后只留下峡谷里的两点红光。","duration":29.977,"width":1920,"height":1080,"ai":true,"year":"","id":"694408882ff7def584a6fb56","files":["captions.vtt","cover.webp","film.mp4","lite.mp4","poster.webp","preview.mp4","social.jpg","still-1.webp","still-2.webp","thumb.webp","tile.webp"],"tint":"#f1f2ee","captions":"WEBVTT\n\n00:00:00.050 --\u003e 00:00:03.800\n[短促的节拍，引擎轰鸣]\n\n00:00:04.280 --\u003e 00:00:06.330\n[金属扣合声]\n\n00:00:06.380 --\u003e 00:00:10.180\n[引擎加速，轮胎摩擦声]\n\n00:00:10.420 --\u003e 00:00:14.340\n[音乐节奏加快]\n\n00:00:15.360 --\u003e 00:00:23.060\n[引擎声随速度升高]\n\n00:00:23.600 --\u003e 00:00:28.610\n[引擎声渐远，鼓点收束]\n\n"},{"title":"腾讯广告创享会","category":"motion","slug":"tencent","summary":"丝带先聚拢成一朵花，再沿着超宽画幅展开。色彩从柔和的粉蓝过渡到深蓝，流动的线条在结尾让出标题的位置。","duration":13.1,"width":1920,"height":768,"ai":true,"year":"2025","id":"ec1e6394c8d1a252401d736e","files":["captions.vtt","cover.webp","film.mp4","lite.mp4","poster.webp","preview.mp4","social.jpg","still-1.webp","still-2.webp","thumb.webp","tile.webp"],"tint":"#f1f4f8","captions":"WEBVTT\n\n00:00:00.060 --\u003e 00:00:03.060\n[低频音效渐强]\n\n00:00:03.500 --\u003e 00:00:08.680\n[电子乐层层展开]\n\n00:00:08.780 --\u003e 00:00:12.540\n[乐声收束，水滴声]\n\n"},{"title":"苏轼","category":"story","slug":"su-shi","summary":"从琼州海峡的一叶帆船，到街巷深处的一扇木门，镜头跟随苏轼走进院落。海风、孩童的脚步与庭前鸟鸣，串起这段第一人称独白。","duration":40.379,"width":1920,"height":1080,"ai":true,"year":"","id":"09c8a6fa3253bd16f4136a8a","files":["captions.vtt","cover.webp","film.mp4","lite.mp4","poster.webp","preview.mp4","social.jpg","still-1.webp","still-2.webp","thumb.webp","tile.webp"],"tint":"#f2f4f1","captions":"WEBVTT\n\n00:00:00.020 --\u003e 00:00:00.990\n[海浪声]\n\n00:00:01.000 --\u003e 00:00:03.330\n绍圣四年孟冬，\n\n00:00:03.360 --\u003e 00:00:06.750\n我乘着木船，渡琼州海峡。\n\n00:00:07.280 --\u003e 00:00:11.100\n咸风裹着椰林的气息，扑在脸上。\n\n00:00:11.400 --\u003e 00:00:14.820\n这里的茅草屋，低矮连片。\n\n00:00:15.050 --\u003e 00:00:17.700\n拄杖的手，还沾着海沙。\n\n00:00:18.140 --\u003e 00:00:21.980\n路上的孩童见了木简，便凑过来。\n\n00:00:22.650 --\u003e 00:00:24.200\n我心念一动，\n\n00:00:24.560 --\u003e 00:00:27.110\n寻了处向阳的院落。\n\n00:00:27.370 --\u003e 00:00:30.540\n扫净蛛网，支起木案，\n\n00:00:31.160 --\u003e 00:00:33.700\n定名“载酒堂”。\n\n00:00:33.980 --\u003e 00:00:39.740\n[鸟鸣声，乐声渐弱]\n\n"},{"title":"SK-II","category":"brand","slug":"sk-ii","summary":"把透明气泡、玻璃瓶身和人物眼神接在一起。黑色衣料在白色画面中短暂出现，再由一组瓶身把画面带回明亮的留白。","duration":15.217,"width":1920,"height":1080,"ai":true,"year":"","id":"12158710f1ef7c6387ecbcf2","files":["captions.vtt","cover.webp","film.mp4","lite.mp4","poster.webp","preview.mp4","social.jpg","still-1.webp","still-2.webp","thumb.webp","tile.webp"],"tint":"#f8f5f2","captions":"WEBVTT\n\n00:00:00.050 --\u003e 00:00:02.530\n[气泡声]\n\n00:00:02.980 --\u003e 00:00:08.880\n[电子乐进入，节奏轻快]\n\n00:00:09.120 --\u003e 00:00:14.650\n[鼓点与掠过声交替]\n\n"}],"publicUrl":"https://ajiaxi666.github.io/films/","staticLinks":true}</script>
+<script id="catalog" type="application/json">{"schema":1,"profile":{"bio":"我用 AI 制作品牌短片与叙事影像，也做动态设计。\n喜欢从画面里找剪切的时机。比如用飞溅的乳霜接水里的气泡，或让树影沿车身掠过，把观众带进下一段路。","email":""},"projects":[{"title":"La Mer","category":"brand","slug":"la-mer","summary":"用水下的浮力表现乳霜的轻盈。罐身从墨绿的褶皱间浮起，飞溅的乳霜接上气泡，珍珠、花瓣与人像在同一束光里起伏。","duration":17.206,"width":1080,"height":1430,"ai":true,"year":"","id":"c16991d7406e264f76d770c7","files":["captions.vtt","cover.webp","film.mp4","lite.mp4","poster.webp","preview.mp4","social.jpg","still-1.webp","still-2.webp","thumb.webp","tile.webp"],"tint":"#f8f7f2","slowPreview":true,"miniatures":{"poster.webp":"UklGRuQAAABXRUJQVlA4INgAAAAwBgCdASoYACAAPvFmp06ppaOiMAwBMB4JYgC7MtDvXhrAoy1ZiZM6jJfV2gAUprwB38p/sTaFfO8AAP7M93HBluY9OnByhxRnJ/l0NHJMx6zF5cWfLG5JGk4q0X2W/uSyXkrBjyCYNmDN6q0fy4M0Ryv4KPNWC/ffRnC/wM59Rm5/YQ6Vmy+Kf6kwMIoTGmH8aivmC4e4xb76gWu0vBGGevtda26Rj4Gt4f5FdAz2cijxlQpNTfToefHcq2yHt5BO2tjz84vHfPCoE1nhopTACZSik3tAAAA=","still-1.webp":"UklGRs4AAABXRUJQVlA4IMIAAACQBQCdASoYACAAPv1oq06rJiOiMAgBYB+JQBbZBDve/ztWDyU2AcfM0fk3B+NMeXN/9nN34AD+6/LqQWh7TeDWto2xjj43nrAuW2IJet/3CEO8u42z9tGxCMNCxyveb2BF0ZquhkIHb8zfz9nj4NUqdAYRU8s+nWcwIXafR1JHcCaIRzElu7Q5tm+Mbcb6TJUsp+478hSqrzwDBZeowT4Fi2EEUHdab/78/w2J9LRwC6Ai9jw/b4yhs53c5R2Y6AAAAA==","still-2.webp":"UklGRgIBAABXRUJQVlA4IPYAAAAwBgCdASoYACAAPv1usVGrJiSiqAqpYB+JbACsL68VkDWvwyfBrDsQH2i/ueIrMI5QV7oMH+a4KGYAAP70IymZFGxh9Sb0PRj7oKkkwBRSNB2jrzpQfLUiBb0NBpoKUOLGvZ/O7NztsRg8vsVBmby6CmT3hhpTVPlU7SnakVxi3cMeebz2NyNk1SWhnH1hwjxySPRAdRyc6ULcGqR10R6nPF4bpgLcC7pbTR9XAmJqMaCI7g6BGQOCC5uY9aaYztYqTcYCAAnbr3HbEako0ow3aXTnemTKLUG75//nb467I4irnhbLeLepPq1jnxORZYeA/XskqAA="},"captions":"WEBVTT\n\n00:00:00.060 --\u003e 00:00:03.900\n[低沉的鼓点和弦乐]\n\n00:00:04.850 --\u003e 00:00:07.180\n[水声随节拍响起]\n\n00:00:07.600 --\u003e 00:00:13.690\n[水下气泡声]\n\n00:00:14.300 --\u003e 00:00:16.430\n[水花溅起，音乐收尾]\n\n"},{"title":"BMW","category":"brand","slug":"bmw","summary":"用尾灯亮起和头盔扣合的几个短切建立速度感。驶入山路后，把节奏交给引擎盖上的树影。镜头拉远，峡谷里只剩两点红光。","duration":29.977,"width":1920,"height":1080,"ai":true,"year":"","id":"694408882ff7def584a6fb56","files":["captions.vtt","cover.webp","film.mp4","lite.mp4","poster.webp","preview.mp4","social.jpg","still-1.webp","still-2.webp","thumb.webp","tile.webp"],"tint":"#f1f2ee","miniatures":{"poster.webp":"UklGRsIAAABXRUJQVlA4ILYAAACwBQCdASogABIAPv1qq06rJiOiMAgBYB+JQBlW5YAz97HDq7r+XrQu+VgIwjNsAfPPjOPNUAAAzfKPuOfvpHQY442sDoCjTwPJx9AAK86fM1zbKxWdh/xjhHrmQGrXH9TAJOn8VQa4Yw9LGtlJ/tIu/xMBuUKqVkhGz9PUVrMIy9/SYlNMAL//f7WH4WZ3jSfnjz3rZOQT9aAMldM0UruJ+Am/fBG+8XEqtQwg+EnapKoD7eAAAA==","still-1.webp":"UklGRrYAAABXRUJQVlA4IKoAAABwBQCdASogABIAPv1or1ErJaQisBgIAWAfiWcAA+UTMBQ4NiKCGvlHLmeZIBJ9sbZFC9QAAP72jVLq0h1fxnLBc3FXTISPZ6MpY2DBlAuFv3ivseSt5xVCPPhZD9tGW/2cIlEhVEtNLFr+tIonmPmhghNnNBIqTlb/Ely5I3jt+qT1EiN2iFCDViKmU3GAMEsZvSUOaIpdaYDLeM4iTDs1Rl8LHm4JmDgAAA==","still-2.webp":"UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASogABIAPv1srlCrJaQisBgIAWAfiWcAzFgQ4kopm9kG7AAA/u9ZMI7Kheeu/gzljGUqUelkt2++r2oRQLYcwLZvUxzB6ZO+DzvvUjUzjkoAAA=="},"captions":"WEBVTT\n\n00:00:00.050 --\u003e 00:00:03.800\n[短促的节拍，引擎轰鸣]\n\n00:00:04.280 --\u003e 00:00:06.330\n[金属扣合声]\n\n00:00:06.380 --\u003e 00:00:10.180\n[引擎加速，轮胎摩擦声]\n\n00:00:10.420 --\u003e 00:00:14.340\n[音乐节奏加快]\n\n00:00:15.360 --\u003e 00:00:23.060\n[引擎声随速度升高]\n\n00:00:23.600 --\u003e 00:00:28.610\n[引擎声渐远，鼓点收束]\n\n"},{"title":"腾讯广告创享会","category":"motion","slug":"tencent","summary":"在超宽画面里，丝带先向中心收拢成花，再舒展到两侧。粉蓝渐变为深蓝，流动的线条放慢，给标题留出阅读时间。","duration":13.1,"width":1920,"height":768,"ai":true,"year":"2025","id":"ec1e6394c8d1a252401d736e","files":["captions.vtt","cover.webp","film.mp4","lite.mp4","poster.webp","preview.mp4","social.jpg","still-1.webp","still-2.webp","thumb.webp","tile.webp"],"tint":"#f1f4f8","miniatures":{"poster.webp":"UklGRoYAAABXRUJQVlA4IHoAAABQBACdASogAAwAPv1qrk8rJiQiMAgBYB+JbACdLwAFpFDHcvrwycCkFr8AAP79fHr8S5zmbALafWGW5gqjZj4v93kzQhe+lmCngC4TJsVPKjO/NQyubyOTZDDtgSnaPAzhINPLnWQS0NNKKlFYPyaSjhstVfFGTAkAAA==","still-1.webp":"UklGRroAAABXRUJQVlA4IK4AAAAwBACdASogAAwAPv1orU6rJiQiMAgBYB+JbACdMoR4GB4gFBzl6AT4mgAA/tWYl4BMjPTegiNa2XHZCYyjRGJfH15YozUuPzxXVdCZ7Gs1Am6HClP5dgRkrGZg60x9K6PZRBE46EHDvv4s6ayXRWqrWv6JBjtq788kcnLqn6ZLG/qHwPIjlmVGnL/2C94LZ+bEizqDJgXTaNtqWGteCh5etgRDbqkenAz5t+EAAAA=","still-2.webp":"UklGRpoAAABXRUJQVlA4II4AAABQBACdASogAAwAPv1ysFArJySisAgBYB+JYgCdMoADgHsEdwtJtQGP8MqAAP7r78cPeaNUzi4AJTcVtFHfr871dilicplANIVUM9nflTc9hOBGQ7u+nIua9kcbu/cvTXKGBoL2W+qyxezEx6Wab2eyxRFiU0NiYP1rvwQtBQWzWTPgms7eFJivL0u4QAAA"},"captions":"WEBVTT\n\n00:00:00.060 --\u003e 00:00:03.060\n[低频音效渐强]\n\n00:00:03.500 --\u003e 00:00:08.680\n[电子乐层层展开]\n\n00:00:08.780 --\u003e 00:00:12.540\n[乐声收束，水滴声]\n\n"},{"title":"苏轼","category":"story","slug":"su-shi","summary":"用声音串起苏轼的第一人称独白。海浪声把人带到琼州海峡，孩童的脚步穿过街巷，镜头最后停在鸟鸣声里的小院。","duration":40.379,"width":1920,"height":1080,"ai":true,"year":"","id":"09c8a6fa3253bd16f4136a8a","files":["captions.vtt","cover.webp","film.mp4","lite.mp4","poster.webp","preview.mp4","social.jpg","still-1.webp","still-2.webp","thumb.webp","tile.webp"],"tint":"#f2f4f1","miniatures":{"poster.webp":"UklGRuwAAABXRUJQVlA4IOAAAADwBQCdASogABIAPv1wsVGrJiSiqAqpYB+JZACdMuu1O0nytiSphg7x4N5p+bSnx2tUOAYbuAohAAD+7UMmkihT+8yCxOo2ZBONpABpotVgQ3cJe3+C3UEc344+0tq2+YDFienNbSWjKKN9ZMg7kMPx/HdzQ/hGEnpo2BHVBqefO4xQ+YoCh7XSYIiym6CMVhWSIpsUA1016q5oPjjV9tN0iTXs6n9gR44LqfPDF2EHly7Wv4+4tkjEHBY+Vw4vUZCqfbVmJvL4E8x+VdjHA1YAAZjoNOS22bC36Z6IvukAAA==","still-1.webp":"UklGRsYAAABXRUJQVlA4ILoAAACQBQCdASogABIAPv1sq06rJiOiMAgBYB+JQBOmYchTBSE+/NhyA8O/153gb3g+506FSMFvpAD+7BxO7dH5BUre1/q8W1i5IgNnEY6/Qtj9wxPczCawno2PGx3/2y1JwYMjBvrWvX7DhXO4/Pe1XKpYJqxc8bcJjkPnUt1fGrRGp24kP195z6ofB0qonDue+ndO87s1al6s7PX7Wi2kgrRd6zgJPI1WxqRrG+dKdbeKnEiw5+BC1QkAAAA=","still-2.webp":"UklGRvgAAABXRUJQVlA4IOwAAADwBQCdASogABIAPv1qrE6rJiQiMAgBYB+JQBUk7JUgK5odn5JUsaa+Ox9o/v57c/SfBqK6JkghAAD1mM+Lyv9luXHxB+5cn57yEbs2o/9Gk8OS/4qwT5xcPFSdBJHHmt11qqYs3M5GcE5hUHNehmrCLB9p0G602vH9mEI/awsdn0X3iFDsK+S3wL3qlIOOy0L4UPU5+E3pvcMJOV+3WzAAPpEqP2/Dx/hQLH0qKd9Ei2uP2BKbZIsbW6xMtfAuUiJ6ZL590VcIP3CLGdKq7+ak2NfNQMTygZKqMjYKqlAC2N30/owScZ9CF4AAAA=="},"captions":"WEBVTT\n\n00:00:00.020 --\u003e 00:00:00.990\n[海浪声]\n\n00:00:01.000 --\u003e 00:00:03.330\n绍圣四年孟冬，\n\n00:00:03.360 --\u003e 00:00:06.750\n我乘着木船，渡琼州海峡。\n\n00:00:07.280 --\u003e 00:00:11.100\n咸风裹着椰林的气息，扑在脸上。\n\n00:00:11.400 --\u003e 00:00:14.820\n这里的茅草屋，低矮连片。\n\n00:00:15.050 --\u003e 00:00:17.700\n拄杖的手，还沾着海沙。\n\n00:00:18.140 --\u003e 00:00:21.980\n路上的孩童见了木简，便凑过来。\n\n00:00:22.650 --\u003e 00:00:24.200\n我心念一动，\n\n00:00:24.560 --\u003e 00:00:27.110\n寻了处向阳的院落。\n\n00:00:27.370 --\u003e 00:00:30.540\n扫净蛛网，支起木案，\n\n00:00:31.160 --\u003e 00:00:33.700\n定名“载酒堂”。\n\n00:00:33.980 --\u003e 00:00:39.740\n[鸟鸣声，乐声渐弱]\n\n"},{"title":"SK-II","category":"brand","slug":"sk-ii","summary":"顺着气泡、瓶身和眼睛里的高光切换镜头。黑色衣料让人物从白色背景中显现，随后画面重新留白，视线落回产品。","duration":15.217,"width":1920,"height":1080,"ai":true,"year":"","id":"12158710f1ef7c6387ecbcf2","files":["captions.vtt","cover.webp","film.mp4","lite.mp4","poster.webp","preview.mp4","social.jpg","still-1.webp","still-2.webp","thumb.webp","tile.webp"],"tint":"#f8f5f2","miniatures":{"poster.webp":"UklGRqYAAABXRUJQVlA4IJoAAAAwBQCdASogABIAPv1srk6rJiSiMAgBYB+JYwDKACHwz1/vbIdGMBpUV5cf8prS2Y9ygAD+7VEOKAYDUR+5IeXlCgJO0qLSAepTqeDMBpPBiZSQcFzF3a1u231IQCxN6YaPCtiCfUzEIl3TrV3ADUn0Y8v/RvaU+3u0ZSWkG/boCT+Gitg5bxb7nnpMz9h+vIYla3nNRL38AAAA","still-1.webp":"UklGRoIAAABXRUJQVlA4IHYAAABwBACdASogABIAPv1ws1GrJiSiqAqpYB+JZwDGQDTvt5qBQtKbGAVaXU9DwAD+9NPWqrn330pYXKN1IIAp2LReDysMFPfd4MBRRSP7PpjGsQVP+cwTC1iU9xsBbCrOybjcrAaera4FFsK1vh10zCdtBHbBAAAA","still-2.webp":"UklGRm4AAABXRUJQVlA4IGIAAACwAwCdASogABIAPv1oq06rJiOiMAgBYB+JZwDImYrw32iK3SkIeAD+3lYTgcwSML1Vob2PlS++CQ6IPgBSvQjyBngrSnrejSMivWX01awSmoyQn5f84lI152842e3IzRpGAA=="},"captions":"WEBVTT\n\n00:00:00.050 --\u003e 00:00:02.530\n[气泡声]\n\n00:00:02.980 --\u003e 00:00:08.880\n[电子乐进入，节奏轻快]\n\n00:00:09.120 --\u003e 00:00:14.650\n[鼓点与掠过声交替]\n\n"}],"publicUrl":"https://ajiaxi666.github.io/films/","staticLinks":true}</script>
 
 </head>
 <body id="top">
@@ -508,11 +514,15 @@ let project=null,playing=null,anchor=null,closing=false,playingQuality=null,prev
 let activeArt=null,activityTimer=0,requestId=0;
 const stillList=f=>f.files.filter(n=>/^still-\d\.webp$/.test(n)).sort();
 const meta=f=>'<span class="meta"><span>'+label(f)+'</span><time>'+duration(f)+'</time></span>';
+function miniature(f,n='poster.webp'){
+ const hint=f.miniatures?.[n];
+ return hint&&/^[A-Za-z0-9+/=]{1,5600}$/.test(hint)?'--low:url(data:image/webp;base64,'+hint+');':''
+}
 function filmWindow(f,priority=false){
  const src=priority?coverURL(f):(mode==='index'?file(f,'thumb.webp'):coverURL(f));
  const initial=films.indexOf(f)<5?' src="'+(f===films[0]?coverURL(f):imageFile(f,'tile.webp','thumb.webp'))+'"':'';
  const img=priority?'fetchpriority="high" src="'+src+'"':('fetchpriority="low" decoding="async"'+initial+' data-src="'+src+'"');
- return '<span class="focal" data-id="'+f.id+'" style="--pos:'+Math.min(100,Math.max(Number(f.focus??50),0))+'% 50%"><img alt="" draggable="false" width="'+f.width+'" height="'+f.height+'" '+img+'><video muted playsinline webkit-playsinline x5-playsinline loop preload="none" tabindex="-1" aria-hidden="true"></video></span>';
+ return '<span class="focal" data-id="'+f.id+'" style="'+miniature(f)+'--pos:'+Math.min(100,Math.max(Number(f.focus??50),0))+'% 50%"><img alt="" draggable="false" width="'+f.width+'" height="'+f.height+'" '+img+'><video muted playsinline webkit-playsinline x5-playsinline loop preload="none" tabindex="-1" aria-hidden="true"></video></span>';
 }
 function loadPoster(item){
  const img=$('img[data-src]',item);
@@ -591,8 +601,11 @@ function select(i,initial=false){
  while(stage.childElementCount>1)stage.firstElementChild.remove();
  const panel=document.createElement('span');
  panel.className='montage'+(duo?' duo':'');
- panel.innerHTML='<span class="hero-clip">'+filmWindow(f,true)+'</span>'+(duo?'<span class="pair">'+stills.map(n=>'<img alt="" src="'+file(f,n)+'">').join('')+'</span>':'');
+ panel.innerHTML='<span class="hero-clip">'+filmWindow(f,true)+'</span>'+(duo?'<span class="pair">'+stills.map(n=>'<span class="sample" style="'+miniature(f,n)+'"><img alt="" src="'+file(f,n)+'"></span>').join('')+'</span>':'');
  stage.append(panel);
+ for(const img of $$('.sample img',panel)){
+  if(!img.complete){img.style.opacity='0';img.onload=()=>{img.style.opacity='1'}}
+ }
  activeArt=$('.focal',panel);
  if(old){
   animate(panel,[{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0% 0 0)'}],580).then(()=>old.remove());
@@ -721,7 +734,7 @@ function showDetail(f,push=true){
  const body=$('.detail-body'),still=stillList(f);
  body.classList.toggle('vertical',f.width<f.height);
  body.innerHTML='<div class="title-row"><h2 id="detail-name" class="'+(/[^\x00-\x7F]/.test(f.title)?'cjk':'')+'">'+esc(f.title)+'</h2>'+meta(f)+'</div>'+
- '<button aria-label="播放正片 '+esc(f.title)+'" class="surface detail-visual" style="--ratio:'+f.width+'/'+f.height+'"><img src="'+coverURL(f)+'" width="'+f.width+'" height="'+f.height+'" fetchpriority="high" alt="">'+playIcon+'</button>'+
+ '<button aria-label="播放正片 '+esc(f.title)+'" class="surface detail-visual" style="'+miniature(f)+'--ratio:'+f.width+'/'+f.height+'"><img src="'+coverURL(f)+'" width="'+f.width+'" height="'+f.height+'" fetchpriority="high" alt="">'+playIcon+'</button>'+
  '<div class="detail-copy"><dl>'+infoPair('作品类型',label(f)+(f.ai?' · AI 生成':''))+infoPair('项目性质',f.nature)+
  infoPair('个人职责',f.role)+infoPair('制作工具',f.tools)+infoPair('作品年份',f.year)+
  infoPair('画幅',(f.width>f.height?'横版':f.width===f.height?'方形':'竖版')+' · '+f.width+' × '+f.height)+'</dl><div class="project-blurb"><p>'+esc(f.summary)+'</p></div></div>'+
