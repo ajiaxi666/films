@@ -9,7 +9,7 @@
 <meta property="og:site_name" content="林鑫亮 · AI 影像与动态设计">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="referrer" content="no-referrer">
-<meta name="portfolio-revision" content="5566261c56fc5bcb">
+<meta name="portfolio-revision" content="39c955a1255a2565">
 <title>SK-II · 林鑫亮 — AI 影像与动态设计</title>
 <meta name="description" content="顺着气泡、瓶身和眼睛里的高光切换镜头。黑色衣料让人物从白色背景中显现，随后画面重新留白，视线落回产品。">
 <meta property="og:title" content="SK-II · 林鑫亮 — AI 影像与动态设计">
@@ -828,7 +828,7 @@ function failed(){
  if(!cinema.open||closing||!playing)return;
  const other=playingQuality==='film'?'lite':'film';
  const options=[['重新播放',()=>startStream(playing,playingQuality,player.currentTime||0,true)]];
- if(playing.files.includes(other+'.mp4'))options.push([other==='lite'?'切换流畅版':'切换高清版',()=>switchQuality(other)]);
+ if(playing.files.includes(other+'.mp4'))options.push([other==='lite'?'切换流畅版':'切换高清版',()=>switchQuality(other,true)]);
  status('影片载入失败，请检查网络后重试。',options)
 }
 function defaultQuality(f){
@@ -877,10 +877,10 @@ function startStream(f,q,seek=0,autoplay=true){
   })
  }else{player.preload='metadata';player.load()}
 }
-function switchQuality(q){
+function switchQuality(q,recover=false){
  if(q===playingQuality||!playing||closing)return;
  const tr=$('track',player);if(tr)ccPrefs.set(playing.slug,tr.track.mode==='showing');
- qualityChoice=q;startStream(playing,q,player.currentTime,!player.paused)
+ qualityChoice=q;startStream(playing,q,player.currentTime,recover||!!player.error||!player.paused)
 }
 function openFilm(f,source,push=true){
  if(cinema.open||closing)return;
